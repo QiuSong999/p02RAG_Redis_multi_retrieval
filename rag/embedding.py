@@ -1,16 +1,4 @@
 """
-前面loader.py文件中的函数把知识库中的内容切分成了文本块，形成文本块列表
-例如：
-     [
-        "Python 是一种高级编程语言……",
-        "FastAPI 是一个基于 Python 的 Web 框架……",
-        "RAG 的英文全称是 Retrieval-Augmented Generation……",
-        "MySQL 是一种关系型数据库管理系统……"
-                ]
-本文件要把这些文本转换成数字向量，这个过程叫 Embedding（文本向量化）
-"""
-
-"""
 embedding:文本向量化模块。
     主要职责：
         1. 读取 .env 中的 DashScope API Key。
@@ -18,9 +6,9 @@ embedding:文本向量化模块。
         3. 返回可用于文本向量化的对象。
 """
 
-import os   #导入 Python 的 os 模块，后面用它读取环境变量中的 API Key
-from dotenv import load_dotenv      # 导入 load_dotenv() 函数，用来读取 .env 文件中的配置
-from langchain_openai import OpenAIEmbeddings
+import os                           #导入 Python 的 os 模块，后面用它读取环境变量中的 API Key
+from dotenv import load_dotenv      #导入 load_dotenv() 函数，用来读取 .env 文件中的配置
+from langchain_openai import OpenAIEmbeddings   #创建Embedding模型对象
 
 
 load_dotenv()   #读取项目根目录下的 .env 文件
@@ -43,6 +31,6 @@ embeddings = OpenAIEmbeddings(
                 )
     和上面是等效的。
     
-OpenAIEmbeddings(...)：通过 DashScope 的 OpenAI 兼容接口调用模型。
-DashScopeEmbeddings(...)：通过 DashScope 专用集成调用模型。
+    OpenAIEmbeddings(...)：通过 DashScope 的 OpenAI 兼容接口调用模型。
+    DashScopeEmbeddings(...)：通过 DashScope 专用集成调用模型。
 """

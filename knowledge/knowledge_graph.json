@@ -1,0 +1,2109 @@
+{
+    "directed": true,
+    "multigraph": true,
+    "graph": {},
+    "nodes": [
+        {
+            "entity_type": "entity",
+            "id": "本制度"
+        },
+        {
+            "entity_type": "entity",
+            "id": "规范公司内部管理"
+        },
+        {
+            "entity_type": "entity",
+            "id": "保障员工合法权益"
+        },
+        {
+            "entity_type": "entity",
+            "id": "提升组织运行效率"
+        },
+        {
+            "entity_type": "entity",
+            "id": "国家相关法律法规"
+        },
+        {
+            "entity_type": "entity",
+            "id": "公司实际情况"
+        },
+        {
+            "entity_type": "entity",
+            "id": "星河科技有限公司全体正式员工"
+        },
+        {
+            "entity_type": "entity",
+            "id": "星河科技有限公司试用期员工"
+        },
+        {
+            "entity_type": "entity",
+            "id": "星河科技有限公司实习生"
+        },
+        {
+            "entity_type": "entity",
+            "id": "星河科技有限公司劳务派遣人员"
+        },
+        {
+            "entity_type": "entity",
+            "id": "星河科技有限公司"
+        },
+        {
+            "entity_type": "entity",
+            "id": "制度公开、流程透明、审批留痕的管理原则"
+        },
+        {
+            "entity_type": "entity",
+            "id": "考勤事项"
+        },
+        {
+            "entity_type": "entity",
+            "id": "公司OA系统"
+        },
+        {
+            "entity_type": "entity",
+            "id": "请假事项"
+        },
+        {
+            "entity_type": "entity",
+            "id": "出差事项"
+        },
+        {
+            "entity_type": "entity",
+            "id": "报销事项"
+        },
+        {
+            "entity_type": "entity",
+            "id": "员工"
+        },
+        {
+            "entity_type": "entity",
+            "id": "《员工手册确认书》"
+        },
+        {
+            "entity_type": "entity",
+            "id": "员工签署《员工手册确认书》"
+        },
+        {
+            "entity_type": "entity",
+            "id": "对本制度的知悉与同意"
+        },
+        {
+            "entity_type": "entity",
+            "id": "标准工时制"
+        },
+        {
+            "entity_type": "entity",
+            "id": "周一至周五9:00至18:00"
+        },
+        {
+            "entity_type": "entity",
+            "id": "12:00至13:00"
+        },
+        {
+            "entity_type": "entity",
+            "id": "8小时"
+        },
+        {
+            "entity_type": "entity",
+            "id": "员工上下班打卡"
+        },
+        {
+            "entity_type": "entity",
+            "id": "公司门禁"
+        },
+        {
+            "entity_type": "entity",
+            "id": "公司OA移动端"
+        },
+        {
+            "entity_type": "entity",
+            "id": "每日上班打卡截止时间"
+        },
+        {
+            "entity_type": "entity",
+            "id": "9:00"
+        },
+        {
+            "entity_type": "entity",
+            "id": "每日下班打卡最早时间"
+        },
+        {
+            "entity_type": "entity",
+            "id": "18:00"
+        },
+        {
+            "entity_type": "entity",
+            "id": "差旅费报销"
+        },
+        {
+            "entity_type": "entity",
+            "id": "《出差申请单》审批截图"
+        },
+        {
+            "entity_type": "entity",
+            "id": "《出差总结报告》"
+        },
+        {
+            "entity_type": "entity",
+            "id": "交通票据"
+        },
+        {
+            "entity_type": "entity",
+            "id": "住宿发票"
+        },
+        {
+            "entity_type": "entity",
+            "id": "支付凭证"
+        },
+        {
+            "entity_type": "entity",
+            "id": "财务部"
+        },
+        {
+            "entity_type": "entity",
+            "id": "缺少上述材料的差旅费报销"
+        },
+        {
+            "entity_type": "entity",
+            "id": "业务招待费"
+        },
+        {
+            "entity_type": "entity",
+            "id": "事先申请"
+        },
+        {
+            "entity_type": "entity",
+            "id": "业务招待费单次招待标准"
+        },
+        {
+            "entity_type": "entity",
+            "id": "人均200元"
+        },
+        {
+            "entity_type": "entity",
+            "id": "业务招待费陪同人数"
+        },
+        {
+            "entity_type": "entity",
+            "id": "对方人数的1/2"
+        },
+        {
+            "entity_type": "entity",
+            "id": "业务招待费报销"
+        },
+        {
+            "entity_type": "entity",
+            "id": "招待对象"
+        },
+        {
+            "entity_type": "entity",
+            "id": "事由"
+        },
+        {
+            "entity_type": "entity",
+            "id": "参与人员"
+        },
+        {
+            "entity_type": "entity",
+            "id": "单笔报销金额超过5000元的报销"
+        },
+        {
+            "entity_type": "entity",
+            "id": "财务负责人"
+        },
+        {
+            "entity_type": "entity",
+            "id": "分管副总"
+        },
+        {
+            "entity_type": "entity",
+            "id": "双重审批"
+        },
+        {
+            "entity_type": "entity",
+            "id": "单笔报销金额超过20000元的报销"
+        },
+        {
+            "entity_type": "entity",
+            "id": "总经理"
+        },
+        {
+            "entity_type": "entity",
+            "id": "所有报销单据"
+        },
+        {
+            "entity_type": "entity",
+            "id": "费用发生后30日内"
+        },
+        {
+            "entity_type": "entity",
+            "id": "跨年度费用"
+        },
+        {
+            "entity_type": "entity",
+            "id": "原则上不予报销"
+        },
+        {
+            "entity_type": "entity",
+            "id": "跨年度费用特殊情况"
+        },
+        {
+            "entity_type": "entity",
+            "id": "财务总监"
+        },
+        {
+            "entity_type": "entity",
+            "id": "OA移动端"
+        },
+        {
+            "entity_type": "entity",
+            "id": "每日上班打卡"
+        },
+        {
+            "entity_type": "entity",
+            "id": "下班打卡"
+        },
+        {
+            "entity_type": "entity",
+            "id": "9:01至9:30到岗"
+        },
+        {
+            "entity_type": "entity",
+            "id": "迟到"
+        },
+        {
+            "entity_type": "entity",
+            "id": "每次扣减当月全勤奖50元"
+        },
+        {
+            "entity_type": "entity",
+            "id": "9:31至11:00到岗"
+        },
+        {
+            "entity_type": "entity",
+            "id": "旷工半天"
+        },
+        {
+            "entity_type": "entity",
+            "id": "11:00之后到岗"
+        },
+        {
+            "entity_type": "entity",
+            "id": "旷工一天"
+        },
+        {
+            "entity_type": "entity",
+            "id": "未经批准提前离岗"
+        },
+        {
+            "entity_type": "entity",
+            "id": "早退"
+        },
+        {
+            "entity_type": "entity",
+            "id": "按迟到标准双倍处理"
+        },
+        {
+            "entity_type": "entity",
+            "id": "员工因公外出、客户拜访或参加外部会议"
+        },
+        {
+            "entity_type": "entity",
+            "id": "《外出申请》"
+        },
+        {
+            "entity_type": "entity",
+            "id": "OA系统"
+        },
+        {
+            "entity_type": "entity",
+            "id": "直属上级"
+        },
+        {
+            "entity_type": "entity",
+            "id": "员工因公外出、客户拜访或参加外部会议经直属上级审批"
+        },
+        {
+            "entity_type": "entity",
+            "id": "正常出勤"
+        },
+        {
+            "entity_type": "entity",
+            "id": "忘记打卡的员工"
+        },
+        {
+            "entity_type": "entity",
+            "id": "《补卡申请》"
+        },
+        {
+            "entity_type": "entity",
+            "id": "OA"
+        },
+        {
+            "entity_type": "entity",
+            "id": "24小时内"
+        },
+        {
+            "entity_type": "entity",
+            "id": "每月补卡次数"
+        },
+        {
+            "entity_type": "entity",
+            "id": "3次"
+        },
+        {
+            "entity_type": "entity",
+            "id": "补卡超过3次的部分"
+        },
+        {
+            "entity_type": "entity",
+            "id": "按迟到处理"
+        },
+        {
+            "entity_type": "entity",
+            "id": "公司"
+        },
+        {
+            "entity_type": "entity",
+            "id": "弹性错峰打卡制度"
+        },
+        {
+            "entity_type": "entity",
+            "id": "研发部门员工"
+        },
+        {
+            "entity_type": "entity",
+            "id": "8:30至10:00"
+        },
+        {
+            "entity_type": "entity",
+            "id": "满8小时"
+        },
+        {
+            "entity_type": "entity",
+            "id": "研发部门弹性错峰固定上班时间具体名单"
+        },
+        {
+            "entity_type": "entity",
+            "id": "部门负责人"
+        },
+        {
+            "entity_type": "entity",
+            "id": "人力资源部"
+        },
+        {
+            "entity_type": "entity",
+            "id": "连续旷工3天"
+        },
+        {
+            "entity_type": "entity",
+            "id": "公司有权依据《劳动合同法》及公司规定解除劳动合同"
+        },
+        {
+            "entity_type": "entity",
+            "id": "一年内累计旷工5天"
+        },
+        {
+            "entity_type": "entity",
+            "id": "《劳动合同法》"
+        },
+        {
+            "entity_type": "entity",
+            "id": "公司规定"
+        },
+        {
+            "entity_type": "entity",
+            "id": "解除劳动合同"
+        },
+        {
+            "entity_type": "entity",
+            "id": "请假审批权限：3天以内"
+        },
+        {
+            "entity_type": "entity",
+            "id": "请假审批权限：3至7天"
+        },
+        {
+            "entity_type": "entity",
+            "id": "请假审批权限：7天以上"
+        },
+        {
+            "entity_type": "entity",
+            "id": "员工因公出差"
+        },
+        {
+            "entity_type": "entity",
+            "id": "《出差申请单》"
+        },
+        {
+            "entity_type": "entity",
+            "id": "出差事由"
+        },
+        {
+            "entity_type": "entity",
+            "id": "目的地"
+        },
+        {
+            "entity_type": "entity",
+            "id": "起止日期"
+        },
+        {
+            "entity_type": "entity",
+            "id": "预计费用"
+        },
+        {
+            "entity_type": "entity",
+            "id": "同行人员"
+        },
+        {
+            "entity_type": "entity",
+            "id": "出差审批权限：省内出差"
+        },
+        {
+            "entity_type": "entity",
+            "id": "出差审批权限：跨省出差"
+        },
+        {
+            "entity_type": "entity",
+            "id": "出差审批权限：境外出差"
+        },
+        {
+            "entity_type": "entity",
+            "id": "员工出差"
+        },
+        {
+            "entity_type": "entity",
+            "id": "行程"
+        },
+        {
+            "entity_type": "entity",
+            "id": "公司协议酒店"
+        },
+        {
+            "entity_type": "entity",
+            "id": "经济舱交通工具"
+        },
+        {
+            "entity_type": "entity",
+            "id": "未经批准擅自升级舱位或入住超标准酒店的超额部分"
+        },
+        {
+            "entity_type": "entity",
+            "id": "个人"
+        },
+        {
+            "entity_type": "entity",
+            "id": "出差期间员工"
+        },
+        {
+            "entity_type": "entity",
+            "id": "每日"
+        },
+        {
+            "entity_type": "entity",
+            "id": "工作简报"
+        },
+        {
+            "entity_type": "entity",
+            "id": "当日工作进展"
+        },
+        {
+            "entity_type": "entity",
+            "id": "次日计划"
+        },
+        {
+            "entity_type": "entity",
+            "id": "出差结束后3个工作日内"
+        },
+        {
+            "entity_type": "entity",
+            "id": "报销申请"
+        },
+        {
+            "entity_type": "entity",
+            "id": "逾期超过15个工作日未报销的报销申请"
+        },
+        {
+            "entity_type": "entity",
+            "id": "火车"
+        },
+        {
+            "entity_type": "entity",
+            "id": "高铁/动车二等座"
+        },
+        {
+            "entity_type": "entity",
+            "id": "普通列车硬卧"
+        },
+        {
+            "entity_type": "entity",
+            "id": "飞机"
+        },
+        {
+            "entity_type": "entity",
+            "id": "经济舱"
+        },
+        {
+            "entity_type": "entity",
+            "id": "须提前 3 天预订"
+        },
+        {
+            "entity_type": "entity",
+            "id": "票价原则上不超过全价经济舱的 8 折"
+        },
+        {
+            "entity_type": "entity",
+            "id": "市内交通"
+        },
+        {
+            "entity_type": "entity",
+            "id": "凭票据实报销"
+        },
+        {
+            "entity_type": "entity",
+            "id": "100 元"
+        },
+        {
+            "entity_type": "entity",
+            "id": "自驾出差"
+        },
+        {
+            "entity_type": "entity",
+            "id": "按公司规定每公里补贴 1.2 元"
+        },
+        {
+            "entity_type": "entity",
+            "id": "凭票报销"
+        },
+        {
+            "entity_type": "entity",
+            "id": "住宿费报销标准（每人每晚）"
+        },
+        {
+            "entity_type": "entity",
+            "id": "不超过 600 元"
+        },
+        {
+            "entity_type": "entity",
+            "id": "不超过 450 元"
+        },
+        {
+            "entity_type": "entity",
+            "id": "不超过 350 元"
+        },
+        {
+            "entity_type": "entity",
+            "id": "北京"
+        },
+        {
+            "entity_type": "entity",
+            "id": "一线城市"
+        },
+        {
+            "entity_type": "entity",
+            "id": "上海"
+        },
+        {
+            "entity_type": "entity",
+            "id": "广州"
+        },
+        {
+            "entity_type": "entity",
+            "id": "深圳"
+        },
+        {
+            "entity_type": "entity",
+            "id": "须提前审批"
+        },
+        {
+            "entity_type": "entity",
+            "id": "伙食补助标准"
+        },
+        {
+            "entity_type": "entity",
+            "id": "每人每天补助 100 元"
+        },
+        {
+            "entity_type": "entity",
+            "id": "按实际出差天数计发"
+        },
+        {
+            "entity_type": "entity",
+            "id": "对方单位已安排用餐"
+        },
+        {
+            "entity_type": "entity",
+            "id": "不再重复补助"
+        },
+        {
+            "entity_type": "entity",
+            "id": "报销"
+        },
+        {
+            "entity_type": "entity",
+            "id": "须提供正规发票"
+        },
+        {
+            "entity_type": "entity",
+            "id": "发票抬头"
+        },
+        {
+            "entity_type": "entity",
+            "id": "公司全称及纳税人识别号"
+        },
+        {
+            "entity_type": "entity",
+            "id": "电子发票"
+        },
+        {
+            "entity_type": "entity",
+            "id": "须打印或上传 PDF 原件"
+        },
+        {
+            "entity_type": "entity",
+            "id": "发票内容"
+        },
+        {
+            "entity_type": "entity",
+            "id": "须与实际业务一致"
+        },
+        {
+            "entity_type": "entity",
+            "id": "发票"
+        },
+        {
+            "entity_type": "entity",
+            "id": "虚开、代开、买卖发票"
+        },
+        {
+            "entity_type": "entity",
+            "id": "公司员工管理制度（2026 修订版）"
+        },
+        {
+            "entity_type": "entity",
+            "id": "第三章 请假管理"
+        },
+        {
+            "entity_type": "entity",
+            "id": "第四章 出差管理"
+        },
+        {
+            "entity_type": "entity",
+            "id": "连续旷工 3 天"
+        },
+        {
+            "entity_type": "entity",
+            "id": "公司有权解除劳动合同"
+        },
+        {
+            "entity_type": "entity",
+            "id": "一年内累计旷工 5 天"
+        },
+        {
+            "entity_type": "entity",
+            "id": "公司解除劳动合同"
+        },
+        {
+            "entity_type": "entity",
+            "id": "《劳动合同法》及公司规定"
+        },
+        {
+            "entity_type": "entity",
+            "id": "员工请假"
+        },
+        {
+            "entity_type": "entity",
+            "id": "OA 系统"
+        },
+        {
+            "entity_type": "entity",
+            "id": "经审批通过"
+        },
+        {
+            "entity_type": "entity",
+            "id": "请假紧急情况"
+        },
+        {
+            "entity_type": "entity",
+            "id": "电话报备"
+        },
+        {
+            "entity_type": "entity",
+            "id": "24 小时内"
+        },
+        {
+            "entity_type": "entity",
+            "id": "事假"
+        },
+        {
+            "entity_type": "entity",
+            "id": "1 个工作日"
+        },
+        {
+            "entity_type": "entity",
+            "id": "单次事假"
+        },
+        {
+            "entity_type": "entity",
+            "id": "3 天"
+        },
+        {
+            "entity_type": "entity",
+            "id": "全年累计事假"
+        },
+        {
+            "entity_type": "entity",
+            "id": "10 天"
+        },
+        {
+            "entity_type": "entity",
+            "id": "事假期间"
+        },
+        {
+            "entity_type": "entity",
+            "id": "不计发工资"
+        },
+        {
+            "entity_type": "entity",
+            "id": "病假"
+        },
+        {
+            "entity_type": "entity",
+            "id": "二级及以上医院出具的病假证明"
+        },
+        {
+            "entity_type": "entity",
+            "id": "连续病假 3 天以上"
+        },
+        {
+            "entity_type": "entity",
+            "id": "诊断证明及病历复印件"
+        },
+        {
+            "entity_type": "entity",
+            "id": "病假工资"
+        },
+        {
+            "entity_type": "entity",
+            "id": "当地最低工资标准的 80%"
+        },
+        {
+            "entity_type": "entity",
+            "id": "员工入职满一年"
+        },
+        {
+            "entity_type": "entity",
+            "id": "带薪年假 5 天"
+        },
+        {
+            "entity_type": "entity",
+            "id": "员工入职满三年"
+        },
+        {
+            "entity_type": "entity",
+            "id": "带薪年假 10 天"
+        },
+        {
+            "entity_type": "entity",
+            "id": "员工入职满十年"
+        },
+        {
+            "entity_type": "entity",
+            "id": "带薪年假 15 天"
+        },
+        {
+            "entity_type": "entity",
+            "id": "年假"
+        },
+        {
+            "entity_type": "entity",
+            "id": "3 个工作日"
+        },
+        {
+            "entity_type": "entity",
+            "id": "原则上不跨年度累计"
+        },
+        {
+            "entity_type": "entity",
+            "id": "婚假"
+        },
+        {
+            "entity_type": "entity",
+            "id": "结婚证复印件"
+        },
+        {
+            "entity_type": "entity",
+            "id": "产假"
+        },
+        {
+            "entity_type": "entity",
+            "id": "国家及公司所在地最新规定"
+        },
+        {
+            "entity_type": "entity",
+            "id": "陪产假"
+        },
+        {
+            "entity_type": "entity",
+            "id": "育儿假"
+        },
+        {
+            "entity_type": "entity",
+            "id": "请假天数 3 天以内"
+        },
+        {
+            "entity_type": "entity",
+            "id": "请假天数 3 至 7 天"
+        },
+        {
+            "entity_type": "entity",
+            "id": "请假天数 7 天以上"
+        },
+        {
+            "entity_type": "entity",
+            "id": "人力资源部及分管副总"
+        }
+    ],
+    "edges": [
+        {
+            "predicate": "制定目的",
+            "source": "本制度",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_1",
+            "target": "规范公司内部管理",
+            "key": 0
+        },
+        {
+            "predicate": "制定目的",
+            "source": "本制度",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_1",
+            "target": "保障员工合法权益",
+            "key": 0
+        },
+        {
+            "predicate": "制定目的",
+            "source": "本制度",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_1",
+            "target": "提升组织运行效率",
+            "key": 0
+        },
+        {
+            "predicate": "制定依据",
+            "source": "本制度",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_1",
+            "target": "国家相关法律法规",
+            "key": 0
+        },
+        {
+            "predicate": "制定依据",
+            "source": "本制度",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_1",
+            "target": "公司实际情况",
+            "key": 0
+        },
+        {
+            "predicate": "适用于",
+            "source": "本制度",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_1",
+            "target": "星河科技有限公司全体正式员工",
+            "key": 0
+        },
+        {
+            "predicate": "适用于",
+            "source": "本制度",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_1",
+            "target": "星河科技有限公司试用期员工",
+            "key": 0
+        },
+        {
+            "predicate": "适用于",
+            "source": "本制度",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_1",
+            "target": "星河科技有限公司实习生",
+            "key": 0
+        },
+        {
+            "predicate": "适用于",
+            "source": "本制度",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_1",
+            "target": "星河科技有限公司劳务派遣人员",
+            "key": 0
+        },
+        {
+            "predicate": "实行",
+            "source": "星河科技有限公司",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_1",
+            "target": "制度公开、流程透明、审批留痕的管理原则",
+            "key": 0
+        },
+        {
+            "predicate": "实行",
+            "source": "星河科技有限公司",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_1",
+            "target": "标准工时制",
+            "key": 0
+        },
+        {
+            "predicate": "须通过",
+            "source": "考勤事项",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_1",
+            "target": "公司OA系统",
+            "key": 0
+        },
+        {
+            "predicate": "须通过",
+            "source": "请假事项",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_1",
+            "target": "公司OA系统",
+            "key": 0
+        },
+        {
+            "predicate": "须通过",
+            "source": "出差事项",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_1",
+            "target": "公司OA系统",
+            "key": 0
+        },
+        {
+            "predicate": "须通过",
+            "source": "报销事项",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_1",
+            "target": "公司OA系统",
+            "key": 0
+        },
+        {
+            "predicate": "入职时应签署",
+            "source": "员工",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_1",
+            "target": "《员工手册确认书》",
+            "key": 0
+        },
+        {
+            "predicate": "视为",
+            "source": "员工签署《员工手册确认书》",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_1",
+            "target": "对本制度的知悉与同意",
+            "key": 0
+        },
+        {
+            "predicate": "工作时间为",
+            "source": "标准工时制",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_1",
+            "target": "周一至周五9:00至18:00",
+            "key": 0
+        },
+        {
+            "predicate": "午休时间为",
+            "source": "标准工时制",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_1",
+            "target": "12:00至13:00",
+            "key": 0
+        },
+        {
+            "predicate": "每日有效工作时间为",
+            "source": "标准工时制",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_1",
+            "target": "8小时",
+            "key": 0
+        },
+        {
+            "predicate": "须通过",
+            "source": "员工上下班打卡",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_1",
+            "target": "公司门禁",
+            "key": 0
+        },
+        {
+            "predicate": "打卡方式",
+            "source": "员工上下班打卡",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_2",
+            "target": "公司门禁",
+            "key": 1
+        },
+        {
+            "predicate": "须通过",
+            "source": "员工上下班打卡",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_1",
+            "target": "公司OA移动端",
+            "key": 0
+        },
+        {
+            "predicate": "打卡方式",
+            "source": "员工上下班打卡",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_2",
+            "target": "OA移动端",
+            "key": 0
+        },
+        {
+            "predicate": "为",
+            "source": "每日上班打卡截止时间",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_1",
+            "target": "9:00",
+            "key": 0
+        },
+        {
+            "predicate": "为",
+            "source": "每日下班打卡最早时间",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_1",
+            "target": "18:00",
+            "key": 0
+        },
+        {
+            "predicate": "须附",
+            "source": "差旅费报销",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_6",
+            "target": "《出差申请单》审批截图",
+            "key": 0
+        },
+        {
+            "predicate": "须附",
+            "source": "差旅费报销",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_6",
+            "target": "《出差总结报告》",
+            "key": 0
+        },
+        {
+            "predicate": "须附",
+            "source": "差旅费报销",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_6",
+            "target": "交通票据",
+            "key": 0
+        },
+        {
+            "predicate": "须附",
+            "source": "差旅费报销",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_6",
+            "target": "住宿发票",
+            "key": 0
+        },
+        {
+            "predicate": "须附",
+            "source": "差旅费报销",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_6",
+            "target": "支付凭证",
+            "key": 0
+        },
+        {
+            "predicate": "提交时限",
+            "source": "《出差总结报告》",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_4",
+            "target": "出差结束后3个工作日内",
+            "key": 0
+        },
+        {
+            "predicate": "提交平台",
+            "source": "《出差总结报告》",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_4",
+            "target": "OA系统",
+            "key": 0
+        },
+        {
+            "predicate": "有权退回补充",
+            "source": "财务部",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_6",
+            "target": "缺少上述材料的差旅费报销",
+            "key": 0
+        },
+        {
+            "predicate": "有权暂停受理",
+            "source": "财务部",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_4",
+            "target": "逾期超过15个工作日未报销的报销申请",
+            "key": 0
+        },
+        {
+            "predicate": "须",
+            "source": "业务招待费",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_6",
+            "target": "事先申请",
+            "key": 0
+        },
+        {
+            "predicate": "不超过",
+            "source": "业务招待费单次招待标准",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_6",
+            "target": "人均200元",
+            "key": 0
+        },
+        {
+            "predicate": "不得超过",
+            "source": "业务招待费陪同人数",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_6",
+            "target": "对方人数的1/2",
+            "key": 0
+        },
+        {
+            "predicate": "须注明",
+            "source": "业务招待费报销",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_6",
+            "target": "招待对象",
+            "key": 0
+        },
+        {
+            "predicate": "须注明",
+            "source": "业务招待费报销",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_6",
+            "target": "事由",
+            "key": 0
+        },
+        {
+            "predicate": "须注明",
+            "source": "业务招待费报销",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_6",
+            "target": "参与人员",
+            "key": 0
+        },
+        {
+            "predicate": "须经审批",
+            "source": "单笔报销金额超过5000元的报销",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_6",
+            "target": "财务负责人",
+            "key": 0
+        },
+        {
+            "predicate": "须经审批",
+            "source": "单笔报销金额超过5000元的报销",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_6",
+            "target": "分管副总",
+            "key": 0
+        },
+        {
+            "predicate": "审批要求",
+            "source": "单笔报销金额超过5000元的报销",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_6",
+            "target": "双重审批",
+            "key": 0
+        },
+        {
+            "predicate": "须报审批",
+            "source": "单笔报销金额超过20000元的报销",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_6",
+            "target": "总经理",
+            "key": 0
+        },
+        {
+            "predicate": "应提交",
+            "source": "所有报销单据",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_6",
+            "target": "费用发生后30日内",
+            "key": 0
+        },
+        {
+            "predicate": "报销原则",
+            "source": "跨年度费用",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_6",
+            "target": "原则上不予报销",
+            "key": 0
+        },
+        {
+            "predicate": "须经批准",
+            "source": "跨年度费用特殊情况",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_6",
+            "target": "财务总监",
+            "key": 0
+        },
+        {
+            "predicate": "截止时间",
+            "source": "每日上班打卡",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_2",
+            "target": "9:00",
+            "key": 0
+        },
+        {
+            "predicate": "最早时间",
+            "source": "下班打卡",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_2",
+            "target": "18:00",
+            "key": 0
+        },
+        {
+            "predicate": "认定为",
+            "source": "9:01至9:30到岗",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_2",
+            "target": "迟到",
+            "key": 0
+        },
+        {
+            "predicate": "处罚",
+            "source": "迟到",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_2",
+            "target": "每次扣减当月全勤奖50元",
+            "key": 0
+        },
+        {
+            "predicate": "认定为",
+            "source": "9:31至11:00到岗",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_2",
+            "target": "旷工半天",
+            "key": 0
+        },
+        {
+            "predicate": "认定为",
+            "source": "11:00之后到岗",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_2",
+            "target": "旷工一天",
+            "key": 0
+        },
+        {
+            "predicate": "认定为",
+            "source": "未经批准提前离岗",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_2",
+            "target": "早退",
+            "key": 0
+        },
+        {
+            "predicate": "处理标准",
+            "source": "早退",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_2",
+            "target": "按迟到标准双倍处理",
+            "key": 0
+        },
+        {
+            "predicate": "须提前提交",
+            "source": "员工因公外出、客户拜访或参加外部会议",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_2",
+            "target": "《外出申请》",
+            "key": 0
+        },
+        {
+            "predicate": "提交系统",
+            "source": "《外出申请》",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_2",
+            "target": "OA系统",
+            "key": 0
+        },
+        {
+            "predicate": "审批主体",
+            "source": "《外出申请》",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_2",
+            "target": "直属上级",
+            "key": 0
+        },
+        {
+            "predicate": "视为",
+            "source": "员工因公外出、客户拜访或参加外部会议经直属上级审批",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_2",
+            "target": "正常出勤",
+            "key": 0
+        },
+        {
+            "predicate": "须提交",
+            "source": "忘记打卡的员工",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_2",
+            "target": "《补卡申请》",
+            "key": 0
+        },
+        {
+            "predicate": "提交系统",
+            "source": "《补卡申请》",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_2",
+            "target": "OA",
+            "key": 0
+        },
+        {
+            "predicate": "提交时限",
+            "source": "《补卡申请》",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_2",
+            "target": "24小时内",
+            "key": 0
+        },
+        {
+            "predicate": "不超过",
+            "source": "每月补卡次数",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_2",
+            "target": "3次",
+            "key": 0
+        },
+        {
+            "predicate": "处理方式",
+            "source": "补卡超过3次的部分",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_2",
+            "target": "按迟到处理",
+            "key": 0
+        },
+        {
+            "predicate": "实行",
+            "source": "公司",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_2",
+            "target": "弹性错峰打卡制度",
+            "key": 0
+        },
+        {
+            "predicate": "有权依据",
+            "source": "公司",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_2",
+            "target": "《劳动合同法》",
+            "key": 0
+        },
+        {
+            "predicate": "有权依据",
+            "source": "公司",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_2",
+            "target": "公司规定",
+            "key": 0
+        },
+        {
+            "predicate": "有权处理",
+            "source": "公司",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_2",
+            "target": "解除劳动合同",
+            "key": 0
+        },
+        {
+            "predicate": "固定上班时间可选时段",
+            "source": "研发部门员工",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_2",
+            "target": "8:30至10:00",
+            "key": 0
+        },
+        {
+            "predicate": "每日在岗时长要求",
+            "source": "研发部门员工",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_2",
+            "target": "满8小时",
+            "key": 0
+        },
+        {
+            "predicate": "报送主体",
+            "source": "研发部门弹性错峰固定上班时间具体名单",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_2",
+            "target": "部门负责人",
+            "key": 0
+        },
+        {
+            "predicate": "备案部门",
+            "source": "研发部门弹性错峰固定上班时间具体名单",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_2",
+            "target": "人力资源部",
+            "key": 0
+        },
+        {
+            "predicate": "规定后果",
+            "source": "连续旷工3天",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_2",
+            "target": "公司有权依据《劳动合同法》及公司规定解除劳动合同",
+            "key": 0
+        },
+        {
+            "predicate": "规定后果",
+            "source": "一年内累计旷工5天",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_2",
+            "target": "公司有权依据《劳动合同法》及公司规定解除劳动合同",
+            "key": 0
+        },
+        {
+            "predicate": "审批主体",
+            "source": "请假审批权限：3天以内",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_4",
+            "target": "直属上级",
+            "key": 0
+        },
+        {
+            "predicate": "审批主体",
+            "source": "请假审批权限：3至7天",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_4",
+            "target": "部门负责人",
+            "key": 0
+        },
+        {
+            "predicate": "须报审批主体",
+            "source": "请假审批权限：7天以上",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_4",
+            "target": "人力资源部",
+            "key": 0
+        },
+        {
+            "predicate": "须报审批主体",
+            "source": "请假审批权限：7天以上",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_4",
+            "target": "分管副总",
+            "key": 0
+        },
+        {
+            "predicate": "提交平台",
+            "source": "员工因公出差",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_4",
+            "target": "OA",
+            "key": 0
+        },
+        {
+            "predicate": "提交材料",
+            "source": "员工因公出差",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_4",
+            "target": "《出差申请单》",
+            "key": 0
+        },
+        {
+            "predicate": "审批主体",
+            "source": "员工因公出差",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_4",
+            "target": "直属上级",
+            "key": 0
+        },
+        {
+            "predicate": "需注明",
+            "source": "《出差申请单》",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_4",
+            "target": "出差事由",
+            "key": 0
+        },
+        {
+            "predicate": "需注明",
+            "source": "《出差申请单》",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_4",
+            "target": "目的地",
+            "key": 0
+        },
+        {
+            "predicate": "需注明",
+            "source": "《出差申请单》",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_4",
+            "target": "起止日期",
+            "key": 0
+        },
+        {
+            "predicate": "需注明",
+            "source": "《出差申请单》",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_4",
+            "target": "预计费用",
+            "key": 0
+        },
+        {
+            "predicate": "需注明",
+            "source": "《出差申请单》",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_4",
+            "target": "同行人员",
+            "key": 0
+        },
+        {
+            "predicate": "审批主体",
+            "source": "出差审批权限：省内出差",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_4",
+            "target": "部门负责人",
+            "key": 0
+        },
+        {
+            "predicate": "审批主体",
+            "source": "出差审批权限：跨省出差",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_4",
+            "target": "分管副总",
+            "key": 0
+        },
+        {
+            "predicate": "须报审批主体",
+            "source": "出差审批权限：境外出差",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_4",
+            "target": "总经理",
+            "key": 0
+        },
+        {
+            "predicate": "应合理规划",
+            "source": "员工出差",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_4",
+            "target": "行程",
+            "key": 0
+        },
+        {
+            "predicate": "优先选择",
+            "source": "员工出差",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_4",
+            "target": "公司协议酒店",
+            "key": 0
+        },
+        {
+            "predicate": "优先选择",
+            "source": "员工出差",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_4",
+            "target": "经济舱交通工具",
+            "key": 0
+        },
+        {
+            "predicate": "承担主体",
+            "source": "未经批准擅自升级舱位或入住超标准酒店的超额部分",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_4",
+            "target": "个人",
+            "key": 0
+        },
+        {
+            "predicate": "提交频率",
+            "source": "出差期间员工",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_4",
+            "target": "每日",
+            "key": 0
+        },
+        {
+            "predicate": "提交平台",
+            "source": "出差期间员工",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_4",
+            "target": "OA",
+            "key": 0
+        },
+        {
+            "predicate": "提交材料",
+            "source": "出差期间员工",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_4",
+            "target": "工作简报",
+            "key": 0
+        },
+        {
+            "predicate": "说明内容",
+            "source": "工作简报",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_4",
+            "target": "当日工作进展",
+            "key": 0
+        },
+        {
+            "predicate": "说明内容",
+            "source": "工作简报",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_4",
+            "target": "次日计划",
+            "key": 0
+        },
+        {
+            "predicate": "完成时限",
+            "source": "报销申请",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_4",
+            "target": "出差结束后3个工作日内",
+            "key": 0
+        },
+        {
+            "predicate": "交通费报销标准",
+            "source": "火车",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_5",
+            "target": "高铁/动车二等座",
+            "key": 0
+        },
+        {
+            "predicate": "交通费报销标准",
+            "source": "火车",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_5",
+            "target": "普通列车硬卧",
+            "key": 0
+        },
+        {
+            "predicate": "交通费报销标准",
+            "source": "飞机",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_5",
+            "target": "经济舱",
+            "key": 0
+        },
+        {
+            "predicate": "预订要求",
+            "source": "飞机",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_5",
+            "target": "须提前 3 天预订",
+            "key": 0
+        },
+        {
+            "predicate": "票价限制",
+            "source": "飞机",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_5",
+            "target": "票价原则上不超过全价经济舱的 8 折",
+            "key": 0
+        },
+        {
+            "predicate": "交通费报销方式",
+            "source": "市内交通",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_5",
+            "target": "凭票据实报销",
+            "key": 0
+        },
+        {
+            "predicate": "单日市内交通费上限",
+            "source": "市内交通",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_5",
+            "target": "100 元",
+            "key": 0
+        },
+        {
+            "predicate": "交通费报销标准",
+            "source": "自驾出差",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_5",
+            "target": "按公司规定每公里补贴 1.2 元",
+            "key": 0
+        },
+        {
+            "predicate": "过路过桥费报销方式",
+            "source": "自驾出差",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_5",
+            "target": "凭票报销",
+            "key": 0
+        },
+        {
+            "predicate": "一线城市（北京、上海、广州、深圳）住宿费上限",
+            "source": "住宿费报销标准（每人每晚）",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_5",
+            "target": "不超过 600 元",
+            "key": 0
+        },
+        {
+            "predicate": "省会城市及计划单列市住宿费上限",
+            "source": "住宿费报销标准（每人每晚）",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_5",
+            "target": "不超过 450 元",
+            "key": 0
+        },
+        {
+            "predicate": "其他城市住宿费上限",
+            "source": "住宿费报销标准（每人每晚）",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_5",
+            "target": "不超过 350 元",
+            "key": 0
+        },
+        {
+            "predicate": "超标部分承担方",
+            "source": "住宿费报销标准（每人每晚）",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_5",
+            "target": "个人",
+            "key": 0
+        },
+        {
+            "predicate": "超标特殊情况要求",
+            "source": "住宿费报销标准（每人每晚）",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_5",
+            "target": "须提前审批",
+            "key": 0
+        },
+        {
+            "predicate": "住宿费报销标准适用类别",
+            "source": "北京",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_5",
+            "target": "一线城市",
+            "key": 0
+        },
+        {
+            "predicate": "住宿费报销标准适用类别",
+            "source": "上海",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_5",
+            "target": "一线城市",
+            "key": 0
+        },
+        {
+            "predicate": "住宿费报销标准适用类别",
+            "source": "广州",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_5",
+            "target": "一线城市",
+            "key": 0
+        },
+        {
+            "predicate": "住宿费报销标准适用类别",
+            "source": "深圳",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_5",
+            "target": "一线城市",
+            "key": 0
+        },
+        {
+            "predicate": "出差期间补助标准",
+            "source": "伙食补助标准",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_5",
+            "target": "每人每天补助 100 元",
+            "key": 0
+        },
+        {
+            "predicate": "计发方式",
+            "source": "伙食补助标准",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_5",
+            "target": "按实际出差天数计发",
+            "key": 0
+        },
+        {
+            "predicate": "伙食补助规定",
+            "source": "对方单位已安排用餐",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_5",
+            "target": "不再重复补助",
+            "key": 0
+        },
+        {
+            "predicate": "票据要求",
+            "source": "报销",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_5",
+            "target": "须提供正规发票",
+            "key": 0
+        },
+        {
+            "predicate": "报销要求",
+            "source": "发票抬头",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_5",
+            "target": "公司全称及纳税人识别号",
+            "key": 0
+        },
+        {
+            "predicate": "报销提交要求",
+            "source": "电子发票",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_5",
+            "target": "须打印或上传 PDF 原件",
+            "key": 0
+        },
+        {
+            "predicate": "报销要求",
+            "source": "发票内容",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_5",
+            "target": "须与实际业务一致",
+            "key": 0
+        },
+        {
+            "predicate": "禁止事项",
+            "source": "发票",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_5",
+            "target": "虚开、代开、买卖发票",
+            "key": 0
+        },
+        {
+            "predicate": "包含章节",
+            "source": "公司员工管理制度（2026 修订版）",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_3",
+            "target": "第三章 请假管理",
+            "key": 0
+        },
+        {
+            "predicate": "包含章节",
+            "source": "公司员工管理制度（2026 修订版）",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_3",
+            "target": "第四章 出差管理",
+            "key": 0
+        },
+        {
+            "predicate": "触发后果",
+            "source": "连续旷工 3 天",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_3",
+            "target": "公司有权解除劳动合同",
+            "key": 0
+        },
+        {
+            "predicate": "触发后果",
+            "source": "一年内累计旷工 5 天",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_3",
+            "target": "公司有权解除劳动合同",
+            "key": 0
+        },
+        {
+            "predicate": "依据",
+            "source": "公司解除劳动合同",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_3",
+            "target": "《劳动合同法》及公司规定",
+            "key": 0
+        },
+        {
+            "predicate": "提交申请平台",
+            "source": "员工请假",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_3",
+            "target": "OA 系统",
+            "key": 0
+        },
+        {
+            "predicate": "休假前提",
+            "source": "员工请假",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_3",
+            "target": "经审批通过",
+            "key": 0
+        },
+        {
+            "predicate": "先报备方式",
+            "source": "请假紧急情况",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_3",
+            "target": "电话报备",
+            "key": 0
+        },
+        {
+            "predicate": "事后补办手续时限",
+            "source": "请假紧急情况",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_3",
+            "target": "24 小时内",
+            "key": 0
+        },
+        {
+            "predicate": "提前申请时限",
+            "source": "事假",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_3",
+            "target": "1 个工作日",
+            "key": 0
+        },
+        {
+            "predicate": "天数上限",
+            "source": "单次事假",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_3",
+            "target": "3 天",
+            "key": 0
+        },
+        {
+            "predicate": "天数上限",
+            "source": "全年累计事假",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_3",
+            "target": "10 天",
+            "key": 0
+        },
+        {
+            "predicate": "工资计发",
+            "source": "事假期间",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_3",
+            "target": "不计发工资",
+            "key": 0
+        },
+        {
+            "predicate": "所需证明",
+            "source": "病假",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_3",
+            "target": "二级及以上医院出具的病假证明",
+            "key": 0
+        },
+        {
+            "predicate": "所需材料",
+            "source": "连续病假 3 天以上",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_3",
+            "target": "诊断证明及病历复印件",
+            "key": 0
+        },
+        {
+            "predicate": "计发标准",
+            "source": "病假工资",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_3",
+            "target": "当地最低工资标准的 80%",
+            "key": 0
+        },
+        {
+            "predicate": "享有",
+            "source": "员工入职满一年",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_3",
+            "target": "带薪年假 5 天",
+            "key": 0
+        },
+        {
+            "predicate": "享有",
+            "source": "员工入职满三年",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_3",
+            "target": "带薪年假 10 天",
+            "key": 0
+        },
+        {
+            "predicate": "享有",
+            "source": "员工入职满十年",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_3",
+            "target": "带薪年假 15 天",
+            "key": 0
+        },
+        {
+            "predicate": "提前申请时限",
+            "source": "年假",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_3",
+            "target": "3 个工作日",
+            "key": 0
+        },
+        {
+            "predicate": "累计原则",
+            "source": "年假",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_3",
+            "target": "原则上不跨年度累计",
+            "key": 0
+        },
+        {
+            "predicate": "天数",
+            "source": "婚假",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_3",
+            "target": "3 天",
+            "key": 0
+        },
+        {
+            "predicate": "所需材料",
+            "source": "婚假",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_3",
+            "target": "结婚证复印件",
+            "key": 0
+        },
+        {
+            "predicate": "执行依据",
+            "source": "产假",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_3",
+            "target": "国家及公司所在地最新规定",
+            "key": 0
+        },
+        {
+            "predicate": "执行依据",
+            "source": "陪产假",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_3",
+            "target": "国家及公司所在地最新规定",
+            "key": 0
+        },
+        {
+            "predicate": "执行依据",
+            "source": "育儿假",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_3",
+            "target": "国家及公司所在地最新规定",
+            "key": 0
+        },
+        {
+            "predicate": "审批主体",
+            "source": "请假天数 3 天以内",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_3",
+            "target": "直属上级",
+            "key": 0
+        },
+        {
+            "predicate": "审批主体",
+            "source": "请假天数 3 至 7 天",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_3",
+            "target": "部门负责人",
+            "key": 0
+        },
+        {
+            "predicate": "审批主体",
+            "source": "请假天数 7 天以上",
+            "document_id": "公司员工管理制度.pdf",
+            "segment_id": "公司员工管理制度.pdf_chunk_3",
+            "target": "人力资源部及分管副总",
+            "key": 0
+        }
+    ]
+}
